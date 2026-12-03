@@ -1,4 +1,4 @@
-# PalcoLivre
+# PalcoLivre 🎵
 
 ## Sobre o projeto
 
@@ -35,3 +35,11 @@ As funcionalidades adicionais serão definidas pela equipe no Documento de Requi
 ## Publicação
 
 A aplicação será publicada no GitHub Pages. O endereço de acesso será acrescentado ao README após a publicação.
+
+---
+
+<div align="center">💙 Desenvolvido com dedicação pela equipe!
+
+Projeto Final Web 1 — 2026.2
+
+</div>
