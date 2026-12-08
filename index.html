@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reserva de Lugares</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>PalcoLivre</h1>
+        <p>Escolha seus assentos para prestigiar nossos espetáculos!</p>
+    </header>
+
+    <main>
+
+        <section class="informacoes">
+            <h2>Escolha seus assentos</h2>
+            <p>Selecione os lugares disponíveis no mapa.</p>
+        </section>
+
+        <section class="legenda">
+            <div>🟩 Disponível</div>
+            <div>🟥 Ocupado</div>
+            <div>🟦 Selecionado</div>
+        </section>
+
+        <section class="mapa">
+
+            <div class="tela">
+                PALCO
+            </div>
+
+            <div class="fileira">
+                <button class="assento">A1</button>
+                <button class="assento">A2</button>
+                <button class="assento ocupado">A3</button>
+                <button class="assento">A4</button>
+                <button class="assento">A5</button>
+                <button class="assento">A6</button>
+                <button class="assento">A7</button>
+                <button class="assento">A8</button>
+                <button class="assento ocupado">A9</button>
+                <button class="assento">A10</button>
+            </div>
+
+            <div class="fileira">
+                <button class="assento">B1</button>
+                <button class="assento">B2</button>
+                <button class="assento">B3</button>
+                <button class="assento">B4</button>
+                <button class="assento ocupado">B5</button>
+                <button class="assento ocupado">B6</button>
+                <button class="assento">B7</button>
+                <button class="assento">B8</button>
+                <button class="assento">B9</button>
+                <button class="assento">B10</button>
+            </div>
+
+            <div class="fileira">
+                <button class="assento ocupado">C1</button>
+                <button class="assento ocupado">C2</button>
+                <button class="assento ocupado">C3</button>
+                <button class="assento">C4</button>
+                <button class="assento">C5</button>
+                <button class="assento">C6</button>
+                <button class="assento">C7</button>
+                <button class="assento ocupado">C8</button>
+                <button class="assento">C9</button>
+                <button class="assento">C10</button>
+            </div>
+        </section>
+
+        <section class="resumo">
+            <h2>Seu pedido</h2>
+            <p>Lugares selecionados: <span id="quantidade">0</span></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - PalcoLivre</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
